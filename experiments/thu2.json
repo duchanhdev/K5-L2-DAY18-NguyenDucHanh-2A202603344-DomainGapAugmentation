@@ -1,0 +1,10 @@
+{
+  "note": "Giam so luong anh mo phong tu 200 xuong 100 de kiem tra anh ao toi co lam anh that tot hon khong.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

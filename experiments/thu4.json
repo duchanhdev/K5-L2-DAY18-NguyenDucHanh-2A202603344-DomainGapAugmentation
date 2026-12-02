@@ -1,0 +1,10 @@
+{
+  "note": "Them 200 anh mo phong va dung mosaic de ghep anh, thu augmentation nang cao xem co vuot anh that hon khong.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"mosaic": 1},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
