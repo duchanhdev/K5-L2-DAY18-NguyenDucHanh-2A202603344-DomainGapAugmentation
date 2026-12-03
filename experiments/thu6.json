@@ -1,0 +1,10 @@
+{
+  "note": "Tang so anh that lap lai tu 1 len 3, giu 200 anh mo phong va mosaic de kiem tra anh that co bi loai nhanh khong.",
+  "real": 3,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 1, "mosaic": 1},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

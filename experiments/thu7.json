@@ -1,0 +1,10 @@
+{
+  "note": "Dung nhieu vong lap anh that va mo phong, them flip ngang va mosaic, tang buoc hoc de tim cau hinh tot nhat.",
+  "real": 3,
+  "synth": {"count": 448},
+  "augment": {"fliplr": 1, "mosaic": 1},
+  "offline": {},
+  "iterations": 1200,
+  "imgsz": 480,
+  "freeze": 10
+}

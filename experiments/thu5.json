@@ -1,0 +1,10 @@
+{
+  "note": "Ket hop 200 anh mo phong voi lat ngang va mosaic de ghep anh, thu xem hai phep tang cua cung lam tot hon.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 1, "mosaic": 1},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
